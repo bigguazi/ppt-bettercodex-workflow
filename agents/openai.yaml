@@ -1,0 +1,7 @@
+interface:
+  display_name: "PPT BetterCodex Workflow"
+  short_description: "PPT design, rebuild, crop, and QA workflow."
+  default_prompt: "Use $ppt-bettercodex-workflow to design PPT layout options and rebuild the selected scheme into an editable deck."
+
+policy:
+  allow_implicit_invocation: true
